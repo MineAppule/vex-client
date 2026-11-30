@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "vexclient",
+  "version": "${version}",
+  "name": "Vex Client",
+  "description": "A Lunar-style client: custom main menu, HUD mods and one-click FPS boost.",
+  "authors": ["Daniel"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.vex.client.VexClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "sodium": "*",
+    "lithium": "*",
+    "ferritecore": "*",
+    "entityculling": "*",
+    "immediatelyfast": "*"
+  }
+}
